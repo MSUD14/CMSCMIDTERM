@@ -1,3 +1,8 @@
+# Modified by Justin Miller
+# CMSC362 Midterm
+# December 2, 2026
+
+
 #!/usr/bin/env bash
 # pipes.sh: Animated pipes terminal screensaver.
 # https://github.com/pipeseroni/pipes.sh
